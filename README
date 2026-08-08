@@ -1,3 +1,5 @@
+I need to figure out how to do the basics on Linux. This is where I plan on doing that. Might use this as an experimental hub in the future as well, who knows. Here's some extra text so that I get a little extra insight into how merging works (website doesn't have this sentence yet).
+
 I got a warning after calling 'git init' in here, it's saying that 'master' is the default name for initialized branches, and that this will change to 'main' in Git 3.0.
 
 To disable warning, call 'git config --global init.defaultBranch <name>
