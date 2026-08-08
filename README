@@ -1,0 +1,7 @@
+I got a warning after calling 'git init' in here, it's saying that 'master' is the default name for initialized branches, and that this will change to 'main' in Git 3.0.
+
+To disable warning, call 'git config --global init.defaultBranch <name>
+
+Rename with 'git branch -m <name>'
+
+Disable warning with 'git config set advice.defaultBranchName false'
