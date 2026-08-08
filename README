@@ -7,3 +7,9 @@ To disable warning, call 'git config --global init.defaultBranch <name>
 Rename with 'git branch -m <name>'
 
 Disable warning with 'git config set advice.defaultBranchName false'
+
+Welp, this wasn't straightforwards at all from my perspective, but I figured out how to connect what I'm seeing from my terminal (nano) to my git install, which is now able to push to this 'test-repository' thing via the terminal. I'm gonna finish this beginner's tutorial that randomly glossed over a strong difficulty spike for some insane reason.
+
+Before I continue, I'll need to rework my steps in here and have an easier setup checklist so that this doesn't take literal hours next time I want to set up, so I'll be redoing this from scratch in the next couple of days.
+
+...You can leave now.
