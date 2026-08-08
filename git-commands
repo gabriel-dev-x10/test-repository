@@ -1,0 +1,40 @@
+I need some way to remember all of my git stuff
+
+git status
+git diff
+[gale@archlinux ~]$ git config --global user.name gabriel-dev
+[gale@archlinux ~]$ git config --global user.email gabriel.dev.x1@protonmail.com
+[gale@archlinux ~]$ git config --global init.default branch main-gamedev
+
+git help config
+git restore --staged git-commands
+git commit -a -m "I just skipped over staging!"
+
+You can do version control from within git's scope in order to undo changes, etc:
+git rm "index.htm"
+git restore "index.htm"
+git mv "index.htm" "secret_website.htm"
+
+See commits log
+git log
+git log --oneline
+git commit -m "text that was mistyped earlier, but is now OK" --amend
+git log -p
+git reset <hash>
+git rebase -i --root
+
+Create new branches
+git branch <new-branch-name>
+
+See branches (there's an indicator for which branch we're in w/ "asterisk" - I've been on arch for like a month smh:
+git branch
+git switch <branch-name>
+git switch -c <new-branch-name>
+git merge -m "(example) I wanted to make Mario Galaxy's fireball powerup, and finalized doing that with a state machine. Putting this on the main project now..." Temp_Stage_Player_Powerups_Fireball
+
+Delete branches
+git branch -d Temp_Stage_Player_Powerups_Fireball
+
+You might try to merge into a "merge conflict"! You need to fix that before you can finalize staging.
+I don't feel like going over this, you're gonna have to ride n' fly when it happens
+
