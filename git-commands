@@ -1,0 +1,9 @@
+I need some way to remember all of my git stuff
+
+git status
+git diff
+[gale@archlinux ~]$ git config --global user.name gabriel-dev
+[gale@archlinux ~]$ git config --global user.email gabriel.dev.x1@protonmail.com
+[gale@archlinux ~]$ git config --global init.default branch main-gamedev
+
+git help config
